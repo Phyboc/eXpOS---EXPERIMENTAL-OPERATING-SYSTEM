@@ -1,0 +1,17 @@
+
+run.sh
+
+
+*~
+*.o
+
+
+*.tmp
+*.dSYM
+*.vscode/
+.DS_Store
+temp*
+test
+
+rootfile.txt
+tags
